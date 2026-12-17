@@ -1,0 +1,7 @@
+{
+  "command": "audit_accessibility",
+  "kwargs": {
+    "course_dir": "examples/course",
+    "min_font_px": 12
+  }
+}

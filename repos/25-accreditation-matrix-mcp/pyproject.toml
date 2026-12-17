@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "accreditation-matrix-mcp"
+version = "0.1.0"
+description = "CLO–accreditation outcome matrix builder and evidence-gap auditor MCP."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0"]
+
+[project.scripts]
+accreditation-matrix-mcp = "accreditation_matrix_mcp.server:main"
+accreditation-matrix-cli = "accreditation_matrix_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "syllabus-contract-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "syllabus_contract_mcp.server"
+      ],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}

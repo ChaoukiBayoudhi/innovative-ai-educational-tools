@@ -1,0 +1,27 @@
+# Publish report
+
+- https://github.com/ChaoukiBayoudhi/curriculum-graph-mcp
+- https://github.com/ChaoukiBayoudhi/slide-pacing-mcp
+- https://github.com/ChaoukiBayoudhi/course-sync-mcp
+- https://github.com/ChaoukiBayoudhi/lab-forge-mcp
+- https://github.com/ChaoukiBayoudhi/bug-lab-mcp
+- https://github.com/ChaoukiBayoudhi/qcm-psychometrics-mcp
+- https://github.com/ChaoukiBayoudhi/exam-isomorph-mcp
+- https://github.com/ChaoukiBayoudhi/viva-agent
+- https://github.com/ChaoukiBayoudhi/deep-probe-mcp
+- https://github.com/ChaoukiBayoudhi/mental-model-mcp
+- https://github.com/ChaoukiBayoudhi/adaptive-digest-skill
+- https://github.com/ChaoukiBayoudhi/exam-lens-mcp
+- https://github.com/ChaoukiBayoudhi/faded-example-mcp
+- https://github.com/ChaoukiBayoudhi/rubric-calibrator-mcp
+- https://github.com/ChaoukiBayoudhi/parsons-trace-mcp
+- https://github.com/ChaoukiBayoudhi/notation-lint-mcp
+- https://github.com/ChaoukiBayoudhi/cbm-calibration-mcp
+- https://github.com/ChaoukiBayoudhi/bilingual-parity-mcp
+- https://github.com/ChaoukiBayoudhi/ects-audit-mcp
+- https://github.com/ChaoukiBayoudhi/exam-slot-mcp
+- https://github.com/ChaoukiBayoudhi/attendance-gate-mcp
+- https://github.com/ChaoukiBayoudhi/jury-defense-mcp
+- https://github.com/ChaoukiBayoudhi/appeal-triage-mcp
+- https://github.com/ChaoukiBayoudhi/workload-balance-mcp
+- https://github.com/ChaoukiBayoudhi/innovative-ai-educational-tools

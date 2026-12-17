@@ -81,6 +81,19 @@ flowchart LR
 | 23 | [appeal-triage-mcp](https://github.com/ChaoukiBayoudhi/appeal-triage-mcp) | Grade-appeal triage & extension equity |
 | 24 | [workload-balance-mcp](https://github.com/ChaoukiBayoudhi/workload-balance-mcp) | Hell-week deadlines & TD-eq load |
 
+### Phase 5 — Next Wave (#25–#32)
+
+| # | Tool | GitHub | Capability |
+|---|---|---|---|
+| 25 | [accreditation-matrix-mcp](https://github.com/ChaoukiBayoudhi/accreditation-matrix-mcp) | ABET/CTI/EUR-ACE/AACSB CLO↔outcome evidence gaps |
+| 26 | [udl-accessibility-mcp](https://github.com/ChaoukiBayoudhi/udl-accessibility-mcp) | Local UDL/WCAG structural audit for `.tex`/`.md`/`.html` |
+| 27 | [peer-review-calib-mcp](https://github.com/ChaoukiBayoudhi/peer-review-calib-mcp) | Outlier reviewers, consensus weights, collusion rings |
+| 28 | [plagiarism-style-mcp](https://github.com/ChaoukiBayoudhi/plagiarism-style-mcp) | Privacy-first draft-evolution stylometry (explainable) |
+| 29 | [syllabus-contract-mcp](https://github.com/ChaoukiBayoudhi/syllabus-contract-mcp) | Weights/policies/calendar machine-checkable contract |
+| 30 | [lab-env-preflight-mcp](https://github.com/ChaoukiBayoudhi/lab-env-preflight-mcp) | `env-contract.yaml` classroom readiness verifier |
+| 31 | [feedback-quality-mcp](https://github.com/ChaoukiBayoudhi/feedback-quality-mcp) | Nicol & Macfarlane-Dick feedback quality audit |
+| 32 | [concept-transfer-mcp](https://github.com/ChaoukiBayoudhi/concept-transfer-mcp) | Far-transfer Domain A→B prompts + answer checks |
+
 Local working copies live under [`repos/`](repos/). Original zip backups remain in [`archives/`](archives/).
 
 ## Unified installer

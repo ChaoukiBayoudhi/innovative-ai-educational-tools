@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "concept-transfer-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "concept_transfer_mcp.server"
+      ]
+    }
+  }
+}

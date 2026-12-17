@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "feedback-quality-mcp"
+version = "0.1.0"
+description = "Nicol-aligned formative feedback quality auditor MCP."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0"]
+
+[project.scripts]
+feedback-quality-mcp = "feedback_quality_mcp.server:main"
+feedback-quality-cli = "feedback_quality_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

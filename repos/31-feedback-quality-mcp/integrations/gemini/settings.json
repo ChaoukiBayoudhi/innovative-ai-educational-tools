@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "feedback-quality-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "feedback_quality_mcp.server"
+      ]
+    }
+  }
+}

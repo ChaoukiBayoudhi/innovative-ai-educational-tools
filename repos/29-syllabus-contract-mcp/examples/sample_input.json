@@ -1,0 +1,7 @@
+{
+  "command": "audit_syllabus_contract",
+  "kwargs": {
+    "text": "Grading:\nProject 100%\n\nPolicies:\nAcademic integrity applies.\n",
+    "calendar_dates": []
+  }
+}

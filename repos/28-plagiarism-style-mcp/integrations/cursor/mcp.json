@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "plagiarism-style-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "plagiarism_style_mcp.server"
+      ]
+    }
+  }
+}

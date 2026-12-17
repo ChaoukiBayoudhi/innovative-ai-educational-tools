@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "syllabus-contract-mcp"
+version = "0.1.0"
+description = "Syllabus-as-contract parser, calendar verifier, and audit MCP."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0"]
+
+[project.scripts]
+syllabus-contract-mcp = "syllabus_contract_mcp.server:main"
+syllabus-contract-cli = "syllabus_contract_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

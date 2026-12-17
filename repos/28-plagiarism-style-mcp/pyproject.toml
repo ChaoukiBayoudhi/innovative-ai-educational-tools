@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plagiarism-style-mcp"
+version = "0.1.0"
+description = "Stylometric draft-shift analysis and character n-gram overlap MCP (advisory only)."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0"]
+
+[project.scripts]
+plagiarism-style-mcp = "plagiarism_style_mcp.server:main"
+plagiarism-style-cli = "plagiarism_style_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

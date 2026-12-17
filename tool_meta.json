@@ -394,7 +394,7 @@
         "doc": "Export verified isomorphic exam variants as ready-to-compile LaTeX sections."
       }
     ],
-    "has_examples": false,
+    "has_examples": true,
     "test_files": [
       "test_exam_isomorph.py"
     ]
@@ -405,6 +405,10 @@
     "pkg": "viva_agent",
     "project_name": "viva-agent",
     "scripts": [
+      [
+        "viva-agent",
+        "viva_agent.server:main"
+      ],
       [
         "viva-agent-cli",
         "viva_agent.cli:main"
@@ -433,7 +437,7 @@
         "doc": "Detect buzzword reliance vs. causal explanation and flag the Illusion of Competence."
       }
     ],
-    "has_examples": false,
+    "has_examples": true,
     "test_files": [
       "test_viva_agent.py"
     ]
@@ -472,7 +476,7 @@
         "doc": "Compute 2D mastery vector per concept: surface_recall (0..1) vs. transfer_depth (0..1)."
       }
     ],
-    "has_examples": false,
+    "has_examples": true,
     "test_files": [
       "test_deep_probe.py"
     ]
@@ -509,7 +513,7 @@
         "doc": "Compare a learner's causal graph against the instructor's reference DAG."
       }
     ],
-    "has_examples": false,
+    "has_examples": true,
     "test_files": [
       "test_mental_model.py"
     ]
@@ -520,6 +524,10 @@
     "pkg": "adaptive_digest_skill",
     "project_name": "adaptive-digest-skill",
     "scripts": [
+      [
+        "adaptive-digest-skill",
+        "adaptive_digest_skill.server:main"
+      ],
       [
         "adaptive-digest-cli",
         "adaptive_digest_skill.cli:main"
@@ -541,7 +549,7 @@
         "doc": "Compress mastered topics to 1-line anchors and expand weak areas based on real errors."
       }
     ],
-    "has_examples": false,
+    "has_examples": true,
     "test_files": [
       "test_adaptive_digest.py"
     ]
@@ -570,7 +578,7 @@
         "doc": "Build lecture/lab/exam hit counts per concept and flag blind spots."
       }
     ],
-    "has_examples": false,
+    "has_examples": true,
     "test_files": [
       "test_exam_lens.py"
     ]
@@ -608,7 +616,7 @@
         "doc": "Generate a 5-stage (L0..L4) faded worked-example sequence from ordered solution steps."
       }
     ],
-    "has_examples": false,
+    "has_examples": true,
     "test_files": [
       "test_faded_example.py"
     ]
@@ -647,7 +655,7 @@
         "doc": "Flag vague, unmeasurable adjectives and missing observable anchors in a grading rubric."
       }
     ],
-    "has_examples": false,
+    "has_examples": true,
     "test_files": [
       "test_rubric_calibrator.py"
     ]
@@ -688,7 +696,7 @@
         "doc": "Execute a Python function under sys.settrace to capture an exact step-by-step variable trace table."
       }
     ],
-    "has_examples": false,
+    "has_examples": true,
     "test_files": [
       "test_parsons_trace.py"
     ]
@@ -717,7 +725,7 @@
         "doc": "Scan .tex and .md files to detect symbol overloading / notation collisions."
       }
     ],
-    "has_examples": false,
+    "has_examples": true,
     "test_files": [
       "test_notation_lint.py"
     ]
@@ -746,7 +754,7 @@
         "doc": "Compute CBM score, Brier score, calibration error, and lucky-guess / dangerous-misconception counts."
       }
     ],
-    "has_examples": false,
+    "has_examples": true,
     "test_files": [
       "test_cbm_calibration.py"
     ]
@@ -777,7 +785,7 @@
         "doc": "Compare EN and FR editions for structural parity and required bilingual term usage."
       }
     ],
-    "has_examples": false,
+    "has_examples": true,
     "test_files": [
       "test_bilingual_parity.py"
     ]
@@ -788,6 +796,10 @@
     "pkg": "ects_audit_mcp",
     "project_name": "ects-audit-mcp",
     "scripts": [
+      [
+        "ects-audit-mcp",
+        "ects_audit_mcp.server:main"
+      ],
       [
         "ects-audit-cli",
         "ects_audit_mcp.cli:main"
@@ -813,7 +825,7 @@
         "doc": ""
       }
     ],
-    "has_examples": false,
+    "has_examples": true,
     "test_files": [
       "test_engine.py"
     ]
@@ -824,6 +836,10 @@
     "pkg": "exam_slot_mcp",
     "project_name": "exam-slot-mcp",
     "scripts": [
+      [
+        "exam-slot-mcp",
+        "exam_slot_mcp.server:main"
+      ],
       [
         "exam-slot-cli",
         "exam_slot_mcp.cli:main"
@@ -851,7 +867,7 @@
         "doc": ""
       }
     ],
-    "has_examples": false,
+    "has_examples": true,
     "test_files": [
       "test_engine.py"
     ]
@@ -862,6 +878,10 @@
     "pkg": "attendance_gate_mcp",
     "project_name": "attendance-gate-mcp",
     "scripts": [
+      [
+        "attendance-gate-mcp",
+        "attendance_gate_mcp.server:main"
+      ],
       [
         "attendance-gate-cli",
         "attendance_gate_mcp.cli:main"
@@ -884,7 +904,7 @@
         "doc": ""
       }
     ],
-    "has_examples": false,
+    "has_examples": true,
     "test_files": [
       "test_engine.py"
     ]
@@ -895,6 +915,10 @@
     "pkg": "jury_defense_mcp",
     "project_name": "jury-defense-mcp",
     "scripts": [
+      [
+        "jury-defense-mcp",
+        "jury_defense_mcp.server:main"
+      ],
       [
         "jury-defense-cli",
         "jury_defense_mcp.cli:main"
@@ -920,7 +944,7 @@
         "doc": ""
       }
     ],
-    "has_examples": false,
+    "has_examples": true,
     "test_files": [
       "test_engine.py"
     ]
@@ -931,6 +955,10 @@
     "pkg": "appeal_triage_mcp",
     "project_name": "appeal-triage-mcp",
     "scripts": [
+      [
+        "appeal-triage-mcp",
+        "appeal_triage_mcp.server:main"
+      ],
       [
         "appeal-triage-cli",
         "appeal_triage_mcp.cli:main"
@@ -953,7 +981,7 @@
         "doc": ""
       }
     ],
-    "has_examples": false,
+    "has_examples": true,
     "test_files": [
       "test_engine.py"
     ]
@@ -964,6 +992,10 @@
     "pkg": "workload_balance_mcp",
     "project_name": "workload-balance-mcp",
     "scripts": [
+      [
+        "workload-balance-mcp",
+        "workload_balance_mcp.server:main"
+      ],
       [
         "workload-balance-cli",
         "workload_balance_mcp.cli:main"
@@ -987,7 +1019,315 @@
         "doc": ""
       }
     ],
-    "has_examples": false,
+    "has_examples": true,
+    "test_files": [
+      "test_engine.py"
+    ]
+  },
+  {
+    "dir": "25-accreditation-matrix-mcp",
+    "slug": "accreditation-matrix-mcp",
+    "pkg": "accreditation_matrix_mcp",
+    "project_name": "accreditation-matrix-mcp",
+    "scripts": [
+      [
+        "accreditation-matrix-mcp",
+        "accreditation_matrix_mcp.server:main"
+      ],
+      [
+        "accreditation-matrix-cli",
+        "accreditation_matrix_mcp.cli:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "list_frameworks",
+        "args": [],
+        "doc": "Return supported accreditation frameworks and outcome codes."
+      },
+      {
+        "name": "build_clo_outcome_matrix",
+        "args": [
+          "clos",
+          "framework"
+        ],
+        "doc": "Map course learning outcomes to framework outcome codes."
+      },
+      {
+        "name": "audit_evidence_gaps",
+        "args": [
+          "matrix_result",
+          "assessments",
+          "artifacts"
+        ],
+        "doc": "Flag framework outcomes that lack linked assessments or artifacts."
+      }
+    ],
+    "has_examples": true,
+    "test_files": [
+      "test_engine.py"
+    ]
+  },
+  {
+    "dir": "26-udl-accessibility-mcp",
+    "slug": "udl-accessibility-mcp",
+    "pkg": "udl_accessibility_mcp",
+    "project_name": "udl-accessibility-mcp",
+    "scripts": [
+      [
+        "udl-accessibility-mcp",
+        "udl_accessibility_mcp.server:main"
+      ],
+      [
+        "udl-accessibility-cli",
+        "udl_accessibility_mcp.cli:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "audit_accessibility",
+        "args": [
+          "course_dir",
+          "min_font_px"
+        ],
+        "doc": "Scan .md/.tex/.html under course_dir for common structural accessibility issues."
+      }
+    ],
+    "has_examples": true,
+    "test_files": [
+      "test_engine.py"
+    ]
+  },
+  {
+    "dir": "27-peer-review-calib-mcp",
+    "slug": "peer-review-calib-mcp",
+    "pkg": "peer_review_calib_mcp",
+    "project_name": "peer-review-calib-mcp",
+    "scripts": [
+      [
+        "peer-review-calib-mcp",
+        "peer_review_calib_mcp.server:main"
+      ],
+      [
+        "peer-review-calib-cli",
+        "peer_review_calib_mcp.cli:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "calibrate_peer_reviews",
+        "args": [
+          "reviews",
+          "z_threshold"
+        ],
+        "doc": "Z-score reviewer means and flag outlier scores."
+      },
+      {
+        "name": "detect_collusion_rings",
+        "args": [
+          "reviews",
+          "min_reciprocal",
+          "generous_threshold"
+        ],
+        "doc": "Detect pairs/groups with mutual high scores (potential collusion)."
+      }
+    ],
+    "has_examples": true,
+    "test_files": [
+      "test_engine.py"
+    ]
+  },
+  {
+    "dir": "28-plagiarism-style-mcp",
+    "slug": "plagiarism-style-mcp",
+    "pkg": "plagiarism_style_mcp",
+    "project_name": "plagiarism-style-mcp",
+    "scripts": [
+      [
+        "plagiarism-style-mcp",
+        "plagiarism_style_mcp.server:main"
+      ],
+      [
+        "plagiarism-style-cli",
+        "plagiarism_style_mcp.cli:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "compare_draft_snapshots",
+        "args": [
+          "snapshots",
+          "shift_threshold"
+        ],
+        "doc": "Compare ordered draft snapshots for stylometric shifts."
+      },
+      {
+        "name": "pairwise_overlap",
+        "args": [
+          "text_a",
+          "text_b",
+          "n"
+        ],
+        "doc": "Character n-gram Jaccard similarity between two texts."
+      }
+    ],
+    "has_examples": true,
+    "test_files": [
+      "test_engine.py"
+    ]
+  },
+  {
+    "dir": "29-syllabus-contract-mcp",
+    "slug": "syllabus-contract-mcp",
+    "pkg": "syllabus_contract_mcp",
+    "project_name": "syllabus-contract-mcp",
+    "scripts": [
+      [
+        "syllabus-contract-mcp",
+        "syllabus_contract_mcp.server:main"
+      ],
+      [
+        "syllabus-contract-cli",
+        "syllabus_contract_mcp.cli:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "parse_syllabus_contract",
+        "args": [
+          "text"
+        ],
+        "doc": "Extract syllabus contract sections, weights, and cited dates."
+      },
+      {
+        "name": "verify_against_calendar",
+        "args": [
+          "contract",
+          "calendar_dates"
+        ],
+        "doc": "Check syllabus dates against an authoritative calendar list."
+      },
+      {
+        "name": "audit_syllabus_contract",
+        "args": [
+          "text",
+          "calendar_dates"
+        ],
+        "doc": "Parse syllabus contract and optionally verify calendar alignment."
+      }
+    ],
+    "has_examples": true,
+    "test_files": [
+      "test_engine.py"
+    ]
+  },
+  {
+    "dir": "30-lab-env-preflight-mcp",
+    "slug": "lab-env-preflight-mcp",
+    "pkg": "lab_env_preflight_mcp",
+    "project_name": "lab-env-preflight-mcp",
+    "scripts": [
+      [
+        "lab-env-preflight-mcp",
+        "lab_env_preflight_mcp.server:main"
+      ],
+      [
+        "lab-env-preflight-cli",
+        "lab_env_preflight_mcp.cli:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "load_env_contract",
+        "args": [
+          "path"
+        ],
+        "doc": "Load a lab environment contract from JSON or minimal YAML."
+      },
+      {
+        "name": "preflight_lab_env",
+        "args": [
+          "contract",
+          "contract_path"
+        ],
+        "doc": "Check Python version, binaries, ports, and env vars from a contract."
+      }
+    ],
+    "has_examples": true,
+    "test_files": [
+      "test_engine.py"
+    ]
+  },
+  {
+    "dir": "31-feedback-quality-mcp",
+    "slug": "feedback-quality-mcp",
+    "pkg": "feedback_quality_mcp",
+    "project_name": "feedback-quality-mcp",
+    "scripts": [
+      [
+        "feedback-quality-mcp",
+        "feedback_quality_mcp.server:main"
+      ],
+      [
+        "feedback-quality-cli",
+        "feedback_quality_mcp.cli:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "audit_feedback",
+        "args": [
+          "comments",
+          "rubric_criteria"
+        ],
+        "doc": "Audit instructor comments against Nicol-style formative feedback heuristics."
+      }
+    ],
+    "has_examples": true,
+    "test_files": [
+      "test_engine.py"
+    ]
+  },
+  {
+    "dir": "32-concept-transfer-mcp",
+    "slug": "concept-transfer-mcp",
+    "pkg": "concept_transfer_mcp",
+    "project_name": "concept-transfer-mcp",
+    "scripts": [
+      [
+        "concept-transfer-mcp",
+        "concept_transfer_mcp.server:main"
+      ],
+      [
+        "concept-transfer-cli",
+        "concept_transfer_mcp.cli:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "generate_transfer_prompts",
+        "args": [
+          "principle",
+          "domain_a",
+          "domain_b",
+          "entity_a",
+          "count"
+        ],
+        "doc": "Generate far-transfer prompts linking a principle across two domains."
+      },
+      {
+        "name": "verify_transfer_answer",
+        "args": [
+          "answer",
+          "domain_a",
+          "domain_b",
+          "principle",
+          "min_chars"
+        ],
+        "doc": "Check that a learner answer references both domains and the principle."
+      }
+    ],
+    "has_examples": true,
     "test_files": [
       "test_engine.py"
     ]

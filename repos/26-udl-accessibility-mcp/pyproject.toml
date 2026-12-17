@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "udl-accessibility-mcp"
+version = "0.1.0"
+description = "UDL/WCAG-oriented structural accessibility audit for course artifacts MCP."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0"]
+
+[project.scripts]
+udl-accessibility-mcp = "udl_accessibility_mcp.server:main"
+udl-accessibility-cli = "udl_accessibility_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

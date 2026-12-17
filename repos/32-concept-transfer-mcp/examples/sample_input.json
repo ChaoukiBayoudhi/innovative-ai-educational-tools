@@ -1,0 +1,10 @@
+{
+  "command": "generate_transfer_prompts",
+  "kwargs": {
+    "principle": "feedback loops",
+    "domain_a": "control systems",
+    "domain_b": "ecology",
+    "entity_a": "a predator-prey model",
+    "count": 4
+  }
+}

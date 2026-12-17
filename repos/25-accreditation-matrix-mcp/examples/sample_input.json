@@ -1,0 +1,13 @@
+{
+  "command": "build_clo_outcome_matrix",
+  "kwargs": {
+    "framework": "ABET-EAC",
+    "clos": [
+      {
+        "id": "CLO1",
+        "description": "Apply engineering design",
+        "outcomes": ["SO1", "SO2"]
+      }
+    ]
+  }
+}

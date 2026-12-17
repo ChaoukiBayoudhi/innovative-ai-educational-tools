@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "concept-transfer-mcp"
+version = "0.1.0"
+description = "Far-transfer prompt generator and answer verifier MCP."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0"]
+
+[project.scripts]
+concept-transfer-mcp = "concept_transfer_mcp.server:main"
+concept-transfer-cli = "concept_transfer_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

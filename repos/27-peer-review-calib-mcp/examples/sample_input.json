@@ -1,0 +1,13 @@
+{
+  "command": "calibrate_peer_reviews",
+  "kwargs": {
+    "z_threshold": 2.0,
+    "reviews": [
+      {
+        "reviewer_id": "R1",
+        "reviewee_id": "S1",
+        "score": 4
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lab-env-preflight-mcp"
+version = "0.1.0"
+description = "Lab environment contract loader and preflight checker MCP."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0"]
+
+[project.scripts]
+lab-env-preflight-mcp = "lab_env_preflight_mcp.server:main"
+lab-env-preflight-cli = "lab_env_preflight_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

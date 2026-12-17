@@ -1,0 +1,12 @@
+{
+  "command": "audit_feedback",
+  "kwargs": {
+    "comments": [
+      {
+        "id": "1",
+        "text": "Next, revise section 2 because the evidence is thin. Focus on analysis."
+      }
+    ],
+    "rubric_criteria": ["analysis"]
+  }
+}

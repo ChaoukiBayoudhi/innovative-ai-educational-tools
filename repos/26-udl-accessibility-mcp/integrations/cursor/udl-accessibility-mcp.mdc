@@ -1,0 +1,13 @@
+---
+description: When to call the udl-accessibility-mcp MCP tool vs editing files directly
+globs:
+alwaysApply: false
+---
+
+# udl-accessibility-mcp
+
+Use the `udl-accessibility-mcp` MCP / CLI for **deterministic verification** (numbers, schedules,
+psychometrics, graphs). Do **not** invent scores, conflicts, or kappa values in prose.
+
+Prefer `python3 -m udl_accessibility_mcp.server` (MCP) or the package CLI with JSON in → JSON out.
+Edit course files directly only for authoring; then re-run this tool to verify.

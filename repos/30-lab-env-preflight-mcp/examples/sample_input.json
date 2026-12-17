@@ -1,0 +1,10 @@
+{
+  "command": "preflight_lab_env",
+  "kwargs": {
+    "contract": {
+      "python_min": "3.10",
+      "commands": ["python3"],
+      "env_vars": ["PATH"]
+    }
+  }
+}

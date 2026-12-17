@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "peer-review-calib-mcp"
+version = "0.1.0"
+description = "Peer review score calibration and reciprocal-collusion ring detector MCP."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0"]
+
+[project.scripts]
+peer-review-calib-mcp = "peer_review_calib_mcp.server:main"
+peer-review-calib-cli = "peer_review_calib_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "lab-env-preflight-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "lab_env_preflight_mcp.server"
+      ]
+    }
+  }
+}

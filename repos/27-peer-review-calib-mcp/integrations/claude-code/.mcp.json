@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "peer-review-calib-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "peer_review_calib_mcp.server"
+      ],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}

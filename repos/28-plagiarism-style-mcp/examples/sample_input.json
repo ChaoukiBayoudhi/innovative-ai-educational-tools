@@ -1,0 +1,8 @@
+{
+  "command": "pairwise_overlap",
+  "kwargs": {
+    "text_a": "Sample paragraph one.",
+    "text_b": "Sample paragraph two.",
+    "n": 5
+  }
+}

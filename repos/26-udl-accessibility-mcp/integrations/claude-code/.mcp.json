@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "udl-accessibility-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "udl_accessibility_mcp.server"
+      ],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}
