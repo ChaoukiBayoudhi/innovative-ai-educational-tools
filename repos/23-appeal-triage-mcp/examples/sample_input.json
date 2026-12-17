@@ -1,0 +1,19 @@
+{
+  "input": {
+    "appeals": [
+      {
+        "id": "A1",
+        "student_id": "S1",
+        "component_scores": [
+          4,
+          5,
+          3
+        ],
+        "recorded_total": 11,
+        "age_days": 6,
+        "evidence_attached": true
+      }
+    ],
+    "sla_days": 5
+  }
+}

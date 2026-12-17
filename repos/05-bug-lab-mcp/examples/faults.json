@@ -1,0 +1,24 @@
+{
+  "faults": [
+    {
+      "fault_id": "F01-BOUNDARY",
+      "category": "off_by_one",
+      "learning_objective": "Distinguish inclusive (100%) from strict (<100%) validation boundaries.",
+      "target_file": "app.py",
+      "search_text": "if percent < 0 or percent > 100:",
+      "replace_text": "if percent < 0 or percent >= 100:",
+      "expected_failing_tests": ["test_discount_upper_boundary"],
+      "hint": "Check what happens when a full 100% discount is applied."
+    },
+    {
+      "fault_id": "F02-SQLI",
+      "category": "sql_injection",
+      "learning_objective": "Prevent SQL injection via parameterized queries instead of f-strings.",
+      "target_file": "app.py",
+      "search_text": "return \"SELECT id, email FROM users WHERE username = ?\", (username,)",
+      "replace_text": "return f\"SELECT id, email FROM users WHERE username = '{username}'\", ()",
+      "expected_failing_tests": ["test_sql_parameterized"],
+      "hint": "Never interpolate untrusted user input directly into SQL strings."
+    }
+  ]
+}

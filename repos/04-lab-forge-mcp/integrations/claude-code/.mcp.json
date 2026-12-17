@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "lab-forge-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "lab_forge_mcp.server"
+      ],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}

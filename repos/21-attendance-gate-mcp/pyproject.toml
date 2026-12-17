@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "attendance-gate-mcp"
+version = "0.1.0"
+description = "Attendance eligibility, excuse ledger, and early-warning gatekeeper MCP."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0"]
+
+[project.scripts]
+attendance-gate-mcp = "attendance_gate_mcp.server:main"
+attendance-gate-cli = "attendance_gate_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

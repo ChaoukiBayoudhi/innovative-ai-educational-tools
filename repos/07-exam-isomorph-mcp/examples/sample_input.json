@@ -1,0 +1,8 @@
+{
+  "input": {
+    "template_id": "linear_system_2x2",
+    "count": 2,
+    "seed": 42
+  },
+  "note": "CLI: exam-isomorph-cli list"
+}

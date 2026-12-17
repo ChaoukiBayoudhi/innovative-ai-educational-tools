@@ -1,0 +1,13 @@
+---
+description: When to call the appeal-triage-mcp MCP tool vs editing files directly
+globs:
+alwaysApply: false
+---
+
+# appeal-triage-mcp
+
+Use the `appeal-triage-mcp` MCP / CLI for **deterministic verification** (numbers, schedules,
+psychometrics, graphs). Do **not** invent scores, conflicts, or kappa values in prose.
+
+Prefer `python3 -m appeal_triage_mcp.server` (MCP) or the package CLI with JSON in → JSON out.
+Edit course files directly only for authoring; then re-run this tool to verify.

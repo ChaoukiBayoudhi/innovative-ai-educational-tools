@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "course-sync-mcp"
+version = "0.1.0"
+description = "Single-Source Pedagogical Sync Engine MCP Server: locks lecture notes, slides, exam summaries, labs, QCMs, and bilingual EN/FR glossaries together via semantic anchors, content hashes, version-drift detection, and targeted sync diffs."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+course-sync-cli = "course_sync_mcp.cli:main"
+course-sync-mcp = "course_sync_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

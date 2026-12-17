@@ -1,0 +1,13 @@
+---
+description: When to call the adaptive-digest-skill MCP tool vs editing files directly
+globs:
+alwaysApply: false
+---
+
+# adaptive-digest-skill
+
+Use the `adaptive-digest-skill` MCP / CLI for **deterministic verification** (numbers, schedules,
+psychometrics, graphs). Do **not** invent scores, conflicts, or kappa values in prose.
+
+Prefer `python3 -m adaptive_digest_skill.server` (MCP) or the package CLI with JSON in → JSON out.
+Edit course files directly only for authoring; then re-run this tool to verify.

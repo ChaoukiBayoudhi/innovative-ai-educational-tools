@@ -1,0 +1,20 @@
+{
+  "input": {
+    "records": [
+      {
+        "student_id": "S1",
+        "session": "W1",
+        "status": "present"
+      },
+      {
+        "student_id": "S1",
+        "session": "W2",
+        "status": "absent_unjustified"
+      }
+    ],
+    "policy": {
+      "max_unjustified": 3,
+      "warn_at": 2
+    }
+  }
+}

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "viva-agent"
+version = "0.1.0"
+description = "Socratic Oral-Defense & Explain-Your-Work Protocol (Skill + MCP Server): inspects student code/reports to generate targeted 5-minute viva scripts and detects Illusion of Competence."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0"]
+
+[project.scripts]
+viva-agent = "viva_agent.server:main"
+viva-agent-cli = "viva_agent.cli:main"
+viva-agent-mcp = "viva_agent.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mental-model-mcp"
+version = "0.1.0"
+description = "Causal Mental-Model Diff Tool (Tool + MCP Server + Skill): extracts causal edges from a learner explanation and diffs them against the instructor reference DAG."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0"]
+
+[project.scripts]
+mental-model-cli = "mental_model_mcp.cli:main"
+mental-model-mcp = "mental_model_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "parsons-trace-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "parsons_trace_mcp.server"
+      ]
+    }
+  }
+}

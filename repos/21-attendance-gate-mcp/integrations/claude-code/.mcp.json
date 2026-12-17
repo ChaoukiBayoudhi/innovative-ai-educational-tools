@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "attendance-gate-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "attendance_gate_mcp.server"
+      ],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "jury-defense-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "jury_defense_mcp.server"
+      ]
+    }
+  }
+}

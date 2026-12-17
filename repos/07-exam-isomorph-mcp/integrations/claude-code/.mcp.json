@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "exam-isomorph-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "exam_isomorph_mcp.server"
+      ],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "input": {
+    "student_record": {
+      "student_id": "S101",
+      "modules": [
+        {
+          "id": "ALG",
+          "semester": "S1",
+          "ue": "UE1",
+          "grade": 13.0,
+          "coef": 2,
+          "credits": 4
+        },
+        {
+          "id": "DB",
+          "semester": "S1",
+          "ue": "UE1",
+          "grade": 8.0,
+          "coef": 1,
+          "credits": 2
+        },
+        {
+          "id": "SEC",
+          "semester": "S1",
+          "ue": "UE2",
+          "grade": 4.0,
+          "coef": 1,
+          "credits": 4
+        }
+      ]
+    },
+    "degree_rules": {
+      "required_credits": 10,
+      "pass_mark": 10.0,
+      "eliminatory_mark": 5.0
+    }
+  }
+}

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exam-slot-mcp"
+version = "0.1.0"
+description = "Conflict-free exam, room capacity, and proctor load-balancing scheduler MCP."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0"]
+
+[project.scripts]
+exam-slot-mcp = "exam_slot_mcp.server:main"
+exam-slot-cli = "exam_slot_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

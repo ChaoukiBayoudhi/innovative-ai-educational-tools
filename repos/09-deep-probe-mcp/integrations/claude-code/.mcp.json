@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "deep-probe-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "deep_probe_mcp.server"
+      ],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}

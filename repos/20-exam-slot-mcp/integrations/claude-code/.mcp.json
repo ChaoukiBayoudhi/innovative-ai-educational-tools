@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "exam-slot-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "exam_slot_mcp.server"
+      ],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}

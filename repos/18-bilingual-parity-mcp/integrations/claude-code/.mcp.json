@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "bilingual-parity-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "bilingual_parity_mcp.server"
+      ],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}

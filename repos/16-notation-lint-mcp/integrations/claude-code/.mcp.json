@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "notation-lint-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "notation_lint_mcp.server"
+      ],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}

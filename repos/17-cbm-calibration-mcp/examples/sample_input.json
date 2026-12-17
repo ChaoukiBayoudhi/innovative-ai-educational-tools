@@ -1,0 +1,18 @@
+{
+  "input": {
+    "responses": [
+      {
+        "correct": true,
+        "certainty": 3
+      },
+      {
+        "correct": false,
+        "certainty": 3
+      },
+      {
+        "correct": true,
+        "certainty": 1
+      }
+    ]
+  }
+}

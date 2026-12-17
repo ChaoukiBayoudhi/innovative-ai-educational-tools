@@ -1,0 +1,37 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "adaptive-digest-skill",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/tools/build_asymmetric_digest": {
+      "post": {
+        "operationId": "build_asymmetric_digest",
+        "summary": "build_asymmetric_digest",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Engine result",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

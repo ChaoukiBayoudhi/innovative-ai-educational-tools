@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bug-lab-mcp"
+version = "0.1.0"
+description = "Controlled Fault-Injection Lab Builder MCP Server: deterministically injects pedagogically targeted bugs into clean projects and verifies surgical test isolation (fails ONLY on the intended learning objective, passes once fixed)."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+bug-lab-cli = "bug_lab_mcp.cli:main"
+bug-lab-mcp = "bug_lab_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exam-isomorph-mcp"
+version = "0.1.0"
+description = "Isomorphic Parametric Exam Verifier MCP Server: generates structurally equivalent exam variants (A/B/C/...) and proves identical step count, non-degeneracy, uniqueness, and exact numerical cleanliness."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0"]
+sympy = ["sympy>=1.12"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+exam-isomorph-cli = "exam_isomorph_mcp.cli:main"
+exam-isomorph-mcp = "exam_isomorph_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

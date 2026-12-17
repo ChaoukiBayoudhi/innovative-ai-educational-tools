@@ -1,0 +1,9 @@
+{
+  "input": {
+    "code": "def f(x):\\n    y = x + 1\\n    return y\\n",
+    "func_name": "f",
+    "args": [
+      3
+    ]
+  }
+}

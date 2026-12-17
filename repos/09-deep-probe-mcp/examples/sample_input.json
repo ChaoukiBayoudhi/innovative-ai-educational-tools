@@ -1,0 +1,7 @@
+{
+  "input": {
+    "concept": "Transformers",
+    "constraint": "bounded memory",
+    "assumption": "stationary inputs"
+  }
+}

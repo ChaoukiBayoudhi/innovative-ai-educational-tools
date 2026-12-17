@@ -1,0 +1,28 @@
+{
+  "input": {
+    "exams": [
+      {
+        "id": "E1",
+        "students": [
+          "A",
+          "B"
+        ],
+        "duration": 2
+      }
+    ],
+    "slots": [
+      "Mon-9",
+      "Mon-14"
+    ],
+    "rooms": [
+      {
+        "id": "R1",
+        "capacity": 30
+      }
+    ],
+    "proctors": [
+      "P1",
+      "P2"
+    ]
+  }
+}

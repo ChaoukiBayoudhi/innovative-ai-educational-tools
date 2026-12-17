@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "course-sync-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "course_sync_mcp.server"
+      ],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}

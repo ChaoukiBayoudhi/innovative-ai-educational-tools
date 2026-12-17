@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bilingual-parity-mcp"
+version = "0.1.0"
+description = "Bilingual EN/FR Pedagogical Parity Auditor: verifies 1-to-1 frame/section count, equations, code blocks, exercises, and glossary terminology consistency between English and French course editions."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0"]
+
+[project.scripts]
+bilingual-parity-cli = "bilingual_parity_mcp.cli:main"
+bilingual-parity-mcp = "bilingual_parity_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

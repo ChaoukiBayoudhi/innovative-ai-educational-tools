@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "workload-balance-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "workload_balance_mcp.server"
+      ],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}

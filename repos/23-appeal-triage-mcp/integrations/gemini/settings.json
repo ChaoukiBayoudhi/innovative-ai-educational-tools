@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "appeal-triage-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "appeal_triage_mcp.server"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exam-lens-mcp"
+version = "0.1.0"
+description = "Coverage-vs.-Assessment Heatmap MCP Server: scans lectures, labs, and past exams to expose over-taught/untested concepts and under-practiced exam traps."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0"]
+
+[project.scripts]
+exam-lens-cli = "exam_lens_mcp.cli:main"
+exam-lens-mcp = "exam_lens_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

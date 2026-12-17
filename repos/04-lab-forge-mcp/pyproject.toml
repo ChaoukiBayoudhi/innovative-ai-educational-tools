@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lab-forge-mcp"
+version = "0.1.0"
+description = "Adversarial Lab Forge & AI-Resistance Auditor MCP Server: scaffolds calibrated starter code, generates misconception-targeted AST mutants, executes mutation audits against test suites, and scores lab prompts for zero-shot AI resistance."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+lab-forge-cli = "lab_forge_mcp.cli:main"
+lab-forge-mcp = "lab_forge_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

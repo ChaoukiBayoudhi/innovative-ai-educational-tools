@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "slide-pacing-mcp"
+version = "0.1.0"
+description = "Cognitive Load & Pacing Linter MCP Server: analyzes Beamer/LaTeX, Markdown/Marp, and PPTX decks for intrinsic cognitive load, new terms per minute, spoken duration vs. lecture slot, drop-off zones, and split/checkpoint suggestions."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0"]
+pptx = ["python-pptx>=0.6.23"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+slide-pacing-cli = "slide_pacing_mcp.cli:main"
+slide-pacing-mcp = "slide_pacing_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

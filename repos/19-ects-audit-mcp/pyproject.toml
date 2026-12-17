@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ects-audit-mcp"
+version = "0.1.0"
+description = "Deterministic ECTS/LMD degree progression, compensation, and retake simulator MCP."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0"]
+
+[project.scripts]
+ects-audit-mcp = "ects_audit_mcp.server:main"
+ects-audit-cli = "ects_audit_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

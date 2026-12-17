@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "faded-example-mcp"
+version = "0.1.0"
+description = "Faded Worked-Example Sequencer (Cognitive Load Theory / Expertise Reversal): converts step-by-step solutions into calibrated L0-L4 backward/forward faded exercises."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0"]
+
+[project.scripts]
+faded-example-cli = "faded_example_mcp.cli:main"
+faded-example-mcp = "faded_example_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

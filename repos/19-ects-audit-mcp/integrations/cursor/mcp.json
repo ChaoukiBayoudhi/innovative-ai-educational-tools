@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "ects-audit-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "ects_audit_mcp.server"
+      ]
+    }
+  }
+}

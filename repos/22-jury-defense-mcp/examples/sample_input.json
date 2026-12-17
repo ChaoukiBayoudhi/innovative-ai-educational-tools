@@ -1,0 +1,20 @@
+{
+  "input": {
+    "submissions": [
+      {
+        "id": "T1",
+        "milestones": [
+          "report",
+          "code",
+          "slides"
+        ],
+        "supervisor": "DrA"
+      }
+    ],
+    "required_milestones": [
+      "report",
+      "code",
+      "slides"
+    ]
+  }
+}

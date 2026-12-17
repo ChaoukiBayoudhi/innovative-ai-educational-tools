@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "faded-example-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "faded_example_mcp.server"
+      ],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}

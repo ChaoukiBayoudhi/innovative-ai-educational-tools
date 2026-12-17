@@ -1,0 +1,995 @@
+[
+  {
+    "dir": "01-curriculum-graph-mcp",
+    "slug": "curriculum-graph-mcp",
+    "pkg": "curriculum_graph_mcp",
+    "project_name": "curriculum-graph-mcp",
+    "scripts": [
+      [
+        "curriculum-graph-cli",
+        "curriculum_graph_mcp.cli:main"
+      ],
+      [
+        "curriculum-graph-mcp",
+        "curriculum_graph_mcp.server:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "build_curriculum_graph",
+        "args": [
+          "course_dir",
+          "save_path"
+        ],
+        "doc": "Scan a course directory and construct its concept prerequisite DAG."
+      },
+      {
+        "name": "check_prerequisites",
+        "args": [
+          "graph",
+          "concept",
+          "target_chapter"
+        ],
+        "doc": "Verify whether a concept and all of its prerequisites are satisfied before target_chapter."
+      },
+      {
+        "name": "detect_forward_references",
+        "args": [
+          "graph"
+        ],
+        "doc": "Flag every concept or label used/required in a chapter earlier than its introduction."
+      },
+      {
+        "name": "detect_cycles",
+        "args": [
+          "graph"
+        ],
+        "doc": "Find directed prerequisite cycles using DFS."
+      },
+      {
+        "name": "detect_orphan_and_drift",
+        "args": [
+          "graph",
+          "removed_concepts"
+        ],
+        "doc": "Report missing definitions, cycles, orphan concepts, and downstream drift impact."
+      },
+      {
+        "name": "get_concept_timeline",
+        "args": [
+          "graph",
+          "concept"
+        ],
+        "doc": "Return introduced -> reinforced -> assessed timeline for one concept or all concepts."
+      },
+      {
+        "name": "export_graph",
+        "args": [
+          "graph",
+          "fmt"
+        ],
+        "doc": "Export the curriculum DAG as Mermaid, Graphviz DOT, or JSON."
+      },
+      {
+        "name": "summarize_graph",
+        "args": [
+          "graph"
+        ],
+        "doc": "Produce a concise summary combining counts and issue totals."
+      }
+    ],
+    "has_examples": true,
+    "test_files": [
+      "test_curriculum_graph.py"
+    ]
+  },
+  {
+    "dir": "02-slide-pacing-mcp",
+    "slug": "slide-pacing-mcp",
+    "pkg": "slide_pacing_mcp",
+    "project_name": "slide-pacing-mcp",
+    "scripts": [
+      [
+        "slide-pacing-cli",
+        "slide_pacing_mcp.cli:main"
+      ],
+      [
+        "slide-pacing-mcp",
+        "slide_pacing_mcp.server:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "analyze_deck",
+        "args": [
+          "deck_path",
+          "target_minutes",
+          "wpm"
+        ],
+        "doc": "Analyze a slide deck for cognitive load, pacing, drop-off zones, and checkpoints."
+      },
+      {
+        "name": "export_report",
+        "args": [
+          "report",
+          "fmt"
+        ],
+        "doc": "Export a DeckPacingReport as markdown, json, or csv."
+      }
+    ],
+    "has_examples": true,
+    "test_files": [
+      "test_slide_pacing.py"
+    ]
+  },
+  {
+    "dir": "03-course-sync-mcp",
+    "slug": "course-sync-mcp",
+    "pkg": "course_sync_mcp",
+    "project_name": "course-sync-mcp",
+    "scripts": [
+      [
+        "course-sync-cli",
+        "course_sync_mcp.cli:main"
+      ],
+      [
+        "course-sync-mcp",
+        "course_sync_mcp.server:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "check_sync_status",
+        "args": [
+          "course_dir",
+          "required_roles"
+        ],
+        "doc": "Analyze a course repository for stale anchors, missing companion roles, version drift, and glossary gaps."
+      },
+      {
+        "name": "generate_sync_diff",
+        "args": [
+          "course_dir",
+          "anchor_id"
+        ],
+        "doc": "Return targeted diffs for stale anchors (optionally filtered to one anchor_id)."
+      },
+      {
+        "name": "save_lockfile",
+        "args": [
+          "course_dir",
+          "lock_path"
+        ],
+        "doc": "Snapshot all canonical anchor hashes into a lockfile for CI drift checks."
+      },
+      {
+        "name": "verify_against_lockfile",
+        "args": [
+          "course_dir",
+          "lock_path"
+        ],
+        "doc": "Compare current canonical anchors against a previously saved lockfile."
+      }
+    ],
+    "has_examples": true,
+    "test_files": [
+      "test_course_sync.py"
+    ]
+  },
+  {
+    "dir": "04-lab-forge-mcp",
+    "slug": "lab-forge-mcp",
+    "pkg": "lab_forge_mcp",
+    "project_name": "lab-forge-mcp",
+    "scripts": [
+      [
+        "lab-forge-cli",
+        "lab_forge_mcp.cli:main"
+      ],
+      [
+        "lab-forge-mcp",
+        "lab_forge_mcp.server:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "generate_scaffold",
+        "args": [
+          "solution_path",
+          "difficulty"
+        ],
+        "doc": "Generate calibrated starter code with TODO gaps from a Python reference solution."
+      },
+      {
+        "name": "generate_misconception_mutants",
+        "args": [
+          "solution_path",
+          "max_mutants"
+        ],
+        "doc": "Build pedagogically targeted AST mutants representing common student bugs."
+      },
+      {
+        "name": "run_mutation_audit",
+        "args": [
+          "solution_path",
+          "test_path",
+          "max_mutants",
+          "timeout_sec"
+        ],
+        "doc": "Execute generated misconception mutants against a unittest test file inside an isolated temp sandbox."
+      },
+      {
+        "name": "audit_ai_resistance",
+        "args": [
+          "lab_prompt",
+          "solution_path"
+        ],
+        "doc": "Heuristically score how resistant a lab prompt is to trivial zero-shot LLM copy-paste."
+      }
+    ],
+    "has_examples": true,
+    "test_files": [
+      "test_lab_forge.py"
+    ]
+  },
+  {
+    "dir": "05-bug-lab-mcp",
+    "slug": "bug-lab-mcp",
+    "pkg": "bug_lab_mcp",
+    "project_name": "bug-lab-mcp",
+    "scripts": [
+      [
+        "bug-lab-cli",
+        "bug_lab_mcp.cli:main"
+      ],
+      [
+        "bug-lab-mcp",
+        "bug_lab_mcp.server:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "list_fault_catalog",
+        "args": [],
+        "doc": "Return built-in pedagogical fault categories."
+      },
+      {
+        "name": "load_fault_specs",
+        "args": [
+          "spec_path"
+        ],
+        "doc": "Load fault specifications from a JSON file."
+      },
+      {
+        "name": "verify_fault_injection",
+        "args": [
+          "project_dir",
+          "test_file",
+          "faults",
+          "timeout_sec"
+        ],
+        "doc": "Inject each fault in isolation inside a temp copy and verify surgical test failure & clean restore."
+      },
+      {
+        "name": "build_student_lab",
+        "args": [
+          "project_dir",
+          "faults",
+          "output_dir"
+        ],
+        "doc": "Emit a buggy student starter copy and an instructor solution guide into output_dir."
+      }
+    ],
+    "has_examples": true,
+    "test_files": [
+      "test_bug_lab.py"
+    ]
+  },
+  {
+    "dir": "06-qcm-psychometrics-mcp",
+    "slug": "qcm-psychometrics-mcp",
+    "pkg": "qcm_psychometrics_mcp",
+    "project_name": "qcm-psychometrics-mcp",
+    "scripts": [
+      [
+        "qcm-psychometrics-cli",
+        "qcm_psychometrics_mcp.cli:main"
+      ],
+      [
+        "qcm-psychometrics-mcp",
+        "qcm_psychometrics_mcp.server:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "load_qcm_bank",
+        "args": [
+          "path"
+        ],
+        "doc": "Load QCM items from a JSON bank file."
+      },
+      {
+        "name": "audit_item",
+        "args": [
+          "item"
+        ],
+        "doc": "Run psychometric quality, misconception mapping, and blind-solver audits on one item."
+      },
+      {
+        "name": "audit_bank",
+        "args": [
+          "items"
+        ],
+        "doc": "Audit all items in a QCM bank and check answer-key balance + misconception coverage."
+      },
+      {
+        "name": "diagnose_response",
+        "args": [
+          "items",
+          "item_id",
+          "selected_key"
+        ],
+        "doc": "Diagnose a student's selected option using the misconception bank."
+      },
+      {
+        "name": "export_bank",
+        "args": [
+          "items",
+          "fmt"
+        ],
+        "doc": "Export QCM bank to 'json', 'amc' (LaTeX Auto Multiple Choice), 'moodle_xml', or 'qti'."
+      }
+    ],
+    "has_examples": true,
+    "test_files": [
+      "test_qcm_psychometrics.py"
+    ]
+  },
+  {
+    "dir": "07-exam-isomorph-mcp",
+    "slug": "exam-isomorph-mcp",
+    "pkg": "exam_isomorph_mcp",
+    "project_name": "exam-isomorph-mcp",
+    "scripts": [
+      [
+        "exam-isomorph-cli",
+        "exam_isomorph_mcp.cli:main"
+      ],
+      [
+        "exam-isomorph-mcp",
+        "exam_isomorph_mcp.server:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "list_templates",
+        "args": [],
+        "doc": ""
+      },
+      {
+        "name": "generate_and_verify_variants",
+        "args": [
+          "template_id",
+          "count",
+          "seed",
+          "max_denominator"
+        ],
+        "doc": "Generate `count` unique isomorphic variants and verify fairness checks."
+      },
+      {
+        "name": "verify_variants",
+        "args": [
+          "variants",
+          "template_id",
+          "seed",
+          "max_denominator"
+        ],
+        "doc": "Verify structural isomorphism and fairness guarantees across exam variants."
+      },
+      {
+        "name": "export_variants_latex",
+        "args": [
+          "report"
+        ],
+        "doc": "Export verified isomorphic exam variants as ready-to-compile LaTeX sections."
+      }
+    ],
+    "has_examples": false,
+    "test_files": [
+      "test_exam_isomorph.py"
+    ]
+  },
+  {
+    "dir": "08-viva-agent",
+    "slug": "viva-agent",
+    "pkg": "viva_agent",
+    "project_name": "viva-agent",
+    "scripts": [
+      [
+        "viva-agent-cli",
+        "viva_agent.cli:main"
+      ],
+      [
+        "viva-agent-mcp",
+        "viva_agent.server:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "generate_viva_script",
+        "args": [
+          "submission_path",
+          "duration_minutes",
+          "max_questions"
+        ],
+        "doc": "Generate a targeted oral-defense script aimed at the most copy-paste-prone parts of a submission."
+      },
+      {
+        "name": "evaluate_defense_answer",
+        "args": [
+          "answer_text",
+          "self_confidence"
+        ],
+        "doc": "Detect buzzword reliance vs. causal explanation and flag the Illusion of Competence."
+      }
+    ],
+    "has_examples": false,
+    "test_files": [
+      "test_viva_agent.py"
+    ]
+  },
+  {
+    "dir": "09-deep-probe-mcp",
+    "slug": "deep-probe-mcp",
+    "pkg": "deep_probe_mcp",
+    "project_name": "deep-probe-mcp",
+    "scripts": [
+      [
+        "deep-probe-cli",
+        "deep_probe_mcp.cli:main"
+      ],
+      [
+        "deep-probe-mcp",
+        "deep_probe_mcp.server:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "generate_perturbations",
+        "args": [
+          "concept",
+          "constraint",
+          "assumption",
+          "max_probes"
+        ],
+        "doc": "Generate higher-order Bloom (Analyze/Evaluate/Create) perturbation prompts for a concept."
+      },
+      {
+        "name": "compute_mastery_vector",
+        "args": [
+          "records"
+        ],
+        "doc": "Compute 2D mastery vector per concept: surface_recall (0..1) vs. transfer_depth (0..1)."
+      }
+    ],
+    "has_examples": false,
+    "test_files": [
+      "test_deep_probe.py"
+    ]
+  },
+  {
+    "dir": "10-mental-model-mcp",
+    "slug": "mental-model-mcp",
+    "pkg": "mental_model_mcp",
+    "project_name": "mental-model-mcp",
+    "scripts": [
+      [
+        "mental-model-cli",
+        "mental_model_mcp.cli:main"
+      ],
+      [
+        "mental-model-mcp",
+        "mental_model_mcp.server:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "extract_causal_graph",
+        "args": [
+          "text"
+        ],
+        "doc": "Extract unique normalized (cause, effect) directed edges from text or edge notation."
+      },
+      {
+        "name": "diff_mental_models",
+        "args": [
+          "reference_edges",
+          "learner_text_or_edges"
+        ],
+        "doc": "Compare a learner's causal graph against the instructor's reference DAG."
+      }
+    ],
+    "has_examples": false,
+    "test_files": [
+      "test_mental_model.py"
+    ]
+  },
+  {
+    "dir": "11-adaptive-digest-skill",
+    "slug": "adaptive-digest-skill",
+    "pkg": "adaptive_digest_skill",
+    "project_name": "adaptive-digest-skill",
+    "scripts": [
+      [
+        "adaptive-digest-cli",
+        "adaptive_digest_skill.cli:main"
+      ],
+      [
+        "adaptive-digest-mcp",
+        "adaptive_digest_skill.server:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "build_asymmetric_digest",
+        "args": [
+          "topics",
+          "error_logs",
+          "mastery_threshold",
+          "weak_threshold"
+        ],
+        "doc": "Compress mastered topics to 1-line anchors and expand weak areas based on real errors."
+      }
+    ],
+    "has_examples": false,
+    "test_files": [
+      "test_adaptive_digest.py"
+    ]
+  },
+  {
+    "dir": "12-exam-lens-mcp",
+    "slug": "exam-lens-mcp",
+    "pkg": "exam_lens_mcp",
+    "project_name": "exam-lens-mcp",
+    "scripts": [
+      [
+        "exam-lens-cli",
+        "exam_lens_mcp.cli:main"
+      ],
+      [
+        "exam-lens-mcp",
+        "exam_lens_mcp.server:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "analyze_coverage_heatmap",
+        "args": [
+          "course_dir"
+        ],
+        "doc": "Build lecture/lab/exam hit counts per concept and flag blind spots."
+      }
+    ],
+    "has_examples": false,
+    "test_files": [
+      "test_exam_lens.py"
+    ]
+  },
+  {
+    "dir": "13-faded-example-mcp",
+    "slug": "faded-example-mcp",
+    "pkg": "faded_example_mcp",
+    "project_name": "faded-example-mcp",
+    "scripts": [
+      [
+        "faded-example-cli",
+        "faded_example_mcp.cli:main"
+      ],
+      [
+        "faded-example-mcp",
+        "faded_example_mcp.server:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "recommend_fade_level",
+        "args": [
+          "prior_mastery"
+        ],
+        "doc": "Map prior mastery (0.0..1.0) to optimal fade level to prevent expertise reversal."
+      },
+      {
+        "name": "generate_faded_sequence",
+        "args": [
+          "problem_title",
+          "steps",
+          "direction"
+        ],
+        "doc": "Generate a 5-stage (L0..L4) faded worked-example sequence from ordered solution steps."
+      }
+    ],
+    "has_examples": false,
+    "test_files": [
+      "test_faded_example.py"
+    ]
+  },
+  {
+    "dir": "14-rubric-calibrator-mcp",
+    "slug": "rubric-calibrator-mcp",
+    "pkg": "rubric_calibrator_mcp",
+    "project_name": "rubric-calibrator-mcp",
+    "scripts": [
+      [
+        "rubric-calibrator-cli",
+        "rubric_calibrator_mcp.cli:main"
+      ],
+      [
+        "rubric-calibrator-mcp",
+        "rubric_calibrator_mcp.server:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "compute_inter_rater_reliability",
+        "args": [
+          "rater_a",
+          "rater_b",
+          "min_score",
+          "max_score"
+        ],
+        "doc": "Compute exact agreement, Cohen's kappa, quadratic weighted kappa, and grader bias."
+      },
+      {
+        "name": "audit_rubric_ambiguity",
+        "args": [
+          "criteria"
+        ],
+        "doc": "Flag vague, unmeasurable adjectives and missing observable anchors in a grading rubric."
+      }
+    ],
+    "has_examples": false,
+    "test_files": [
+      "test_rubric_calibrator.py"
+    ]
+  },
+  {
+    "dir": "15-parsons-trace-mcp",
+    "slug": "parsons-trace-mcp",
+    "pkg": "parsons_trace_mcp",
+    "project_name": "parsons-trace-mcp",
+    "scripts": [
+      [
+        "parsons-trace-cli",
+        "parsons_trace_mcp.cli:main"
+      ],
+      [
+        "parsons-trace-mcp",
+        "parsons_trace_mcp.server:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "build_parsons_problem",
+        "args": [
+          "code",
+          "seed",
+          "distractors"
+        ],
+        "doc": "Convert clean Python code into a shuffled Parsons problem with exact indent-free answer key."
+      },
+      {
+        "name": "generate_trace_table",
+        "args": [
+          "code",
+          "func_name",
+          "args",
+          "max_steps"
+        ],
+        "doc": "Execute a Python function under sys.settrace to capture an exact step-by-step variable trace table."
+      }
+    ],
+    "has_examples": false,
+    "test_files": [
+      "test_parsons_trace.py"
+    ]
+  },
+  {
+    "dir": "16-notation-lint-mcp",
+    "slug": "notation-lint-mcp",
+    "pkg": "notation_lint_mcp",
+    "project_name": "notation-lint-mcp",
+    "scripts": [
+      [
+        "notation-lint-cli",
+        "notation_lint_mcp.cli:main"
+      ],
+      [
+        "notation-lint-mcp",
+        "notation_lint_mcp.server:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "lint_notation",
+        "args": [
+          "course_dir"
+        ],
+        "doc": "Scan .tex and .md files to detect symbol overloading / notation collisions."
+      }
+    ],
+    "has_examples": false,
+    "test_files": [
+      "test_notation_lint.py"
+    ]
+  },
+  {
+    "dir": "17-cbm-calibration-mcp",
+    "slug": "cbm-calibration-mcp",
+    "pkg": "cbm_calibration_mcp",
+    "project_name": "cbm-calibration-mcp",
+    "scripts": [
+      [
+        "cbm-calibration-cli",
+        "cbm_calibration_mcp.cli:main"
+      ],
+      [
+        "cbm-calibration-mcp",
+        "cbm_calibration_mcp.server:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "score_cbm_responses",
+        "args": [
+          "responses"
+        ],
+        "doc": "Compute CBM score, Brier score, calibration error, and lucky-guess / dangerous-misconception counts."
+      }
+    ],
+    "has_examples": false,
+    "test_files": [
+      "test_cbm_calibration.py"
+    ]
+  },
+  {
+    "dir": "18-bilingual-parity-mcp",
+    "slug": "bilingual-parity-mcp",
+    "pkg": "bilingual_parity_mcp",
+    "project_name": "bilingual-parity-mcp",
+    "scripts": [
+      [
+        "bilingual-parity-cli",
+        "bilingual_parity_mcp.cli:main"
+      ],
+      [
+        "bilingual-parity-mcp",
+        "bilingual_parity_mcp.server:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "audit_bilingual_parity",
+        "args": [
+          "en_path",
+          "fr_path",
+          "glossary"
+        ],
+        "doc": "Compare EN and FR editions for structural parity and required bilingual term usage."
+      }
+    ],
+    "has_examples": false,
+    "test_files": [
+      "test_bilingual_parity.py"
+    ]
+  },
+  {
+    "dir": "19-ects-audit-mcp",
+    "slug": "ects-audit-mcp",
+    "pkg": "ects_audit_mcp",
+    "project_name": "ects-audit-mcp",
+    "scripts": [
+      [
+        "ects-audit-cli",
+        "ects_audit_mcp.cli:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "audit_degree_progress",
+        "args": [
+          "student_record",
+          "degree_rules"
+        ],
+        "doc": ""
+      },
+      {
+        "name": "simulate_retake_impact",
+        "args": [
+          "student_record",
+          "degree_rules",
+          "target_module_id",
+          "max_grade"
+        ],
+        "doc": ""
+      }
+    ],
+    "has_examples": false,
+    "test_files": [
+      "test_engine.py"
+    ]
+  },
+  {
+    "dir": "20-exam-slot-mcp",
+    "slug": "exam-slot-mcp",
+    "pkg": "exam_slot_mcp",
+    "project_name": "exam-slot-mcp",
+    "scripts": [
+      [
+        "exam-slot-cli",
+        "exam_slot_mcp.cli:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "schedule_exams",
+        "args": [
+          "exams",
+          "slots",
+          "rooms",
+          "proctors",
+          "max_per_student_per_day"
+        ],
+        "doc": ""
+      },
+      {
+        "name": "audit_exam_schedule",
+        "args": [
+          "assignments",
+          "exams",
+          "rooms"
+        ],
+        "doc": ""
+      }
+    ],
+    "has_examples": false,
+    "test_files": [
+      "test_engine.py"
+    ]
+  },
+  {
+    "dir": "21-attendance-gate-mcp",
+    "slug": "attendance-gate-mcp",
+    "pkg": "attendance_gate_mcp",
+    "project_name": "attendance-gate-mcp",
+    "scripts": [
+      [
+        "attendance-gate-cli",
+        "attendance_gate_mcp.cli:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "evaluate_attendance_standing",
+        "args": [
+          "records",
+          "policy"
+        ],
+        "doc": ""
+      },
+      {
+        "name": "audit_attendance_ledger",
+        "args": [
+          "records"
+        ],
+        "doc": ""
+      }
+    ],
+    "has_examples": false,
+    "test_files": [
+      "test_engine.py"
+    ]
+  },
+  {
+    "dir": "22-jury-defense-mcp",
+    "slug": "jury-defense-mcp",
+    "pkg": "jury_defense_mcp",
+    "project_name": "jury-defense-mcp",
+    "scripts": [
+      [
+        "jury-defense-cli",
+        "jury_defense_mcp.cli:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "audit_defense_readiness",
+        "args": [
+          "submissions",
+          "required_milestones"
+        ],
+        "doc": ""
+      },
+      {
+        "name": "schedule_jury_defenses",
+        "args": [
+          "defenses",
+          "faculty",
+          "rooms",
+          "slots"
+        ],
+        "doc": ""
+      }
+    ],
+    "has_examples": false,
+    "test_files": [
+      "test_engine.py"
+    ]
+  },
+  {
+    "dir": "23-appeal-triage-mcp",
+    "slug": "appeal-triage-mcp",
+    "pkg": "appeal_triage_mcp",
+    "project_name": "appeal-triage-mcp",
+    "scripts": [
+      [
+        "appeal-triage-cli",
+        "appeal_triage_mcp.cli:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "triage_grade_appeals",
+        "args": [
+          "appeals",
+          "sla_days"
+        ],
+        "doc": ""
+      },
+      {
+        "name": "audit_extension_equity",
+        "args": [
+          "requests"
+        ],
+        "doc": ""
+      }
+    ],
+    "has_examples": false,
+    "test_files": [
+      "test_engine.py"
+    ]
+  },
+  {
+    "dir": "24-workload-balance-mcp",
+    "slug": "workload-balance-mcp",
+    "pkg": "workload_balance_mcp",
+    "project_name": "workload-balance-mcp",
+    "scripts": [
+      [
+        "workload-balance-cli",
+        "workload_balance_mcp.cli:main"
+      ]
+    ],
+    "functions": [
+      {
+        "name": "audit_student_deadlines",
+        "args": [
+          "assessments",
+          "week_cap_weight"
+        ],
+        "doc": ""
+      },
+      {
+        "name": "balance_faculty_service_load",
+        "args": [
+          "faculty_members",
+          "coeffs"
+        ],
+        "doc": ""
+      }
+    ],
+    "has_examples": false,
+    "test_files": [
+      "test_engine.py"
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "rubric-calibrator-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "rubric_calibrator_mcp.server"
+      ]
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "rubric-calibrator-mcp",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/tools/compute_inter_rater_reliability": {
+      "post": {
+        "operationId": "compute_inter_rater_reliability",
+        "summary": "compute_inter_rater_reliability",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Engine result",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/tools/audit_rubric_ambiguity": {
+      "post": {
+        "operationId": "audit_rubric_ambiguity",
+        "summary": "audit_rubric_ambiguity",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Engine result",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

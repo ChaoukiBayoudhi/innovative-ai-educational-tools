@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "exam-lens-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "exam_lens_mcp.server"
+      ],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}

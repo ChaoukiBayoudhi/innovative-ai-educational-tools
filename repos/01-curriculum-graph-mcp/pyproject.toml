@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "curriculum-graph-mcp"
+version = "0.1.0"
+description = "Curriculum Dependency & Drift MCP Server: builds a concept prerequisite DAG from LaTeX/Beamer, Markdown, Jupyter notebooks, and code to detect forward references, missing prerequisites, cycles, orphans, and revision drift."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+curriculum-graph-cli = "curriculum_graph_mcp.cli:main"
+curriculum-graph-mcp = "curriculum_graph_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

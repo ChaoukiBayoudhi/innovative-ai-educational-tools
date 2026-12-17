@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jury-defense-mcp"
+version = "0.1.0"
+description = "Thesis/PFE defense readiness auditor and conflict-free jury scheduler MCP."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0"]
+
+[project.scripts]
+jury-defense-mcp = "jury_defense_mcp.server:main"
+jury-defense-cli = "jury_defense_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

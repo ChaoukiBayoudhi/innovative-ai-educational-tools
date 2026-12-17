@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "notation-lint-mcp"
+version = "0.1.0"
+description = "Cross-Chapter Mathematical Notation & Symbol Collision Linter: detects overloaded symbols (e.g., lambda used for both learning rate and regularization penalty) across LaTeX/Markdown courses."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0"]
+
+[project.scripts]
+notation-lint-cli = "notation_lint_mcp.cli:main"
+notation-lint-mcp = "notation_lint_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

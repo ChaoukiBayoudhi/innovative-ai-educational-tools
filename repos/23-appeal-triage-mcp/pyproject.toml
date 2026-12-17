@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "appeal-triage-mcp"
+version = "0.1.0"
+description = "Grade-appeal arithmetic checker, SLA triage, and extension-equity auditor MCP."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0"]
+
+[project.scripts]
+appeal-triage-mcp = "appeal_triage_mcp.server:main"
+appeal-triage-cli = "appeal_triage_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

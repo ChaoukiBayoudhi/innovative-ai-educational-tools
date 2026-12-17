@@ -1,0 +1,22 @@
+{
+  "input": {
+    "assessments": [
+      {
+        "title": "Lab1",
+        "week": 5,
+        "weight": 2
+      },
+      {
+        "title": "Exam",
+        "week": 5,
+        "weight": 3
+      },
+      {
+        "title": "Essay",
+        "week": 6,
+        "weight": 1
+      }
+    ],
+    "week_cap_weight": 3.0
+  }
+}

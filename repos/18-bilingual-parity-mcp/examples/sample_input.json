@@ -1,0 +1,6 @@
+{
+  "input": {
+    "en_path": "./course_fixture/en.md",
+    "fr_path": "./course_fixture/fr.md"
+  }
+}

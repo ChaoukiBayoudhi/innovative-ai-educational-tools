@@ -1,0 +1,13 @@
+{
+  "input": {
+    "problem_title": "Binary search",
+    "steps": [
+      "set lo/hi",
+      "mid",
+      "compare",
+      "narrow",
+      "return"
+    ],
+    "direction": "forward"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "bug-lab-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "bug_lab_mcp.server"
+      ],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}

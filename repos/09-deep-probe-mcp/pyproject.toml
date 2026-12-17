@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deep-probe-mcp"
+version = "0.1.0"
+description = "Concept-Perturbation & Transfer Depth Tester MCP Server: generates Bloom Analyze/Evaluate/Create perturbations and tracks a 2D mastery vector (Surface Recall vs. Transfer Depth)."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0"]
+
+[project.scripts]
+deep-probe-cli = "deep_probe_mcp.cli:main"
+deep-probe-mcp = "deep_probe_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "adaptive-digest-skill": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "adaptive_digest_skill.server"
+      ]
+    }
+  }
+}

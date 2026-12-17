@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "parsons-trace-mcp"
+version = "0.1.0"
+description = "Parsons Problem & Execution Trace-Table Generator: converts working Python functions into shuffled Parsons blocks (with distractor lines) and exact verified variable trace tables."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0"]
+
+[project.scripts]
+parsons-trace-cli = "parsons_trace_mcp.cli:main"
+parsons-trace-mcp = "parsons_trace_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

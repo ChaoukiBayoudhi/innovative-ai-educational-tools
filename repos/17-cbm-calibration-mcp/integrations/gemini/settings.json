@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "cbm-calibration-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "cbm_calibration_mcp.server"
+      ]
+    }
+  }
+}

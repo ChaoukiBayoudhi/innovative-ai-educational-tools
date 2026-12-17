@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "curriculum-graph-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "curriculum_graph_mcp.server"
+      ],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}

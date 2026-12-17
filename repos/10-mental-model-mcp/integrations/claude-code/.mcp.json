@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "mental-model-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "mental_model_mcp.server"
+      ],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}

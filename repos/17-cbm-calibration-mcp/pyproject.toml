@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cbm-calibration-mcp"
+version = "0.1.0"
+description = "Confidence-Weighted Grading & Calibration Engine (Certainty-Based Marking + Brier Score + Overconfidence Index): detects lucky guessing vs. dangerous misconceptions."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0"]
+
+[project.scripts]
+cbm-calibration-cli = "cbm_calibration_mcp.cli:main"
+cbm-calibration-mcp = "cbm_calibration_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

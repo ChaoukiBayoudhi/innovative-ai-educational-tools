@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "viva-agent": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "viva_agent.server"
+      ],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "slide-pacing-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "slide_pacing_mcp.server"
+      ],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}

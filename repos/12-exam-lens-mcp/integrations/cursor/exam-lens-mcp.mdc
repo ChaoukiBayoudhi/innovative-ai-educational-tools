@@ -1,0 +1,13 @@
+---
+description: When to call the exam-lens-mcp MCP tool vs editing files directly
+globs:
+alwaysApply: false
+---
+
+# exam-lens-mcp
+
+Use the `exam-lens-mcp` MCP / CLI for **deterministic verification** (numbers, schedules,
+psychometrics, graphs). Do **not** invent scores, conflicts, or kappa values in prose.
+
+Prefer `python3 -m exam_lens_mcp.server` (MCP) or the package CLI with JSON in → JSON out.
+Edit course files directly only for authoring; then re-run this tool to verify.
